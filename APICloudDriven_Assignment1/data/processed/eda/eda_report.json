@@ -1,0 +1,67 @@
+{
+  "top_abs_target_correlations": {
+    "worst concave points": 0.7936,
+    "worst perimeter": 0.7829,
+    "mean concave points": 0.7766,
+    "worst radius": 0.7765,
+    "mean perimeter": 0.7426,
+    "worst area": 0.7338,
+    "mean radius": 0.73,
+    "mean area": 0.7002
+  },
+  "binned_and_encoded_columns": [
+    "radius_tier_high",
+    "radius_tier_low",
+    "radius_tier_medium",
+    "area_bin_large_area",
+    "area_bin_medium_area",
+    "area_bin_small_area"
+  ],
+  "categorical_to_numeric": {
+    "radius_tier_vs_mean_area": {
+      "group_means": {
+        "high": 1039.58,
+        "low": 374.92,
+        "medium": 554.9
+      },
+      "anova_f": 528.1144,
+      "p_value": 3.848805457892565e-130
+    }
+  },
+  "categorical_to_categorical": {
+    "radius_tier_vs_diagnosis": {
+      "crosstab": {
+        "benign": {
+          "high": 23,
+          "low": 187,
+          "medium": 147
+        },
+        "malignant": {
+          "high": 164,
+          "low": 9,
+          "medium": 39
+        }
+      },
+      "chi2": 314.1268,
+      "dof": 2,
+      "p_value": 6.140861155118982e-69
+    }
+  },
+  "top_feature_importances": {
+    "worst perimeter": 0.1522,
+    "worst radius": 0.1284,
+    "worst area": 0.1128,
+    "worst concave points": 0.1024,
+    "mean concave points": 0.0911,
+    "mean radius": 0.0861,
+    "mean perimeter": 0.045,
+    "mean concavity": 0.0303,
+    "area error": 0.0279,
+    "worst concavity": 0.0229
+  },
+  "charts": {
+    "univariate": "data/processed/eda/univariate_mean_radius.png",
+    "bivariate": "data/processed/eda/bivariate_radius_vs_diagnosis.png",
+    "correlation_heatmap": "data/processed/eda/correlation_heatmap.png"
+  }
+}
